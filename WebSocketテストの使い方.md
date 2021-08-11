@@ -6,13 +6,23 @@ cd client
 xcodegen
 open client.xcworkspace
 ```
-以下のエラーが発生したら,cocoapodsがインストールされていないので、
-https://qiita.com/ShinokiRyosei/items/3090290cb72434852460 
-このあたりの記事を参考にして、インストールしてください！
 
 ```
 /bin/bash: pod: command not found
 ```
+
+上記のエラーが発生したら,cocoapodsがインストールされていないので、
+https://qiita.com/ShinokiRyosei/items/3090290cb72434852460 
+このあたりの記事を参考にして、インストールしてください！
+M1Macの人はffiがM1チップに対応していないらしいので以下のコマンドが必要になると思います。
+
+```
+sudo arch -x86_64 gem install ffi
+```
+参考文献: https://stackoverflow.com/questions/64901180/running-cocoapods-on-apple-silicon-m1
+
+
+
 
 XcodeをRun.
 
