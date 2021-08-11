@@ -20,16 +20,15 @@ XcodeをRun.
 以下のコマンド
 
 ```
-npm install socket.io
+npm install
 ```
 
-### jsファイル
-websocket_server.js
+### サーバー実行
 
 以下のコマンドを実行する
 
 ```
-node websocket_server.js
+npm run develop
 ```
 
 
