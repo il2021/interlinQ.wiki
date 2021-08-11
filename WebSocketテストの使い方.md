@@ -6,6 +6,12 @@ cd client
 xcodegen
 open client.xcworkspace
 ```
+以下のエラーが発生したら,cocoapodsがインストールされていないので、https://qiita.com/ShinokiRyosei/items/3090290cb72434852460このあたりの記事を参考にして、
+インストールしてください！
+
+```
+/bin/bash: pod: command not found
+```
 
 XcodeをRun.
 
