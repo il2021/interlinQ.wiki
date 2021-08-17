@@ -99,7 +99,7 @@
 
 ### `answer-unblocked`
 
-### `room-closed` (製作中)
+### `room-closed`
 
 | パラメータ | 説明 |
 | --- | --- |
