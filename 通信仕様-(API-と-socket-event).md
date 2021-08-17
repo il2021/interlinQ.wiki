@@ -53,14 +53,14 @@
 | `userId` | ユーザーID (アプリを起動した時に作成する、アプリを消すまで変わらないUUID) |
 | `userName` | ユーザー名 **←追加します** |
 
-### `start-answer` (製作中)
+### `start-answer`
 
 | パラメータ | 説明 |
 | --- | --- |
 | `userId` | ユーザーID |
 | `roomId` | 部屋ID (サーバーが与えるUUID) |
 
-### `submit-answer` (製作中)
+### `submit-answer`
 
 | パラメータ | 説明 |
 | --- | --- |
@@ -76,7 +76,7 @@
 | --- | --- |
 | `roomId` | 部屋ID |
 
-### `room-updated` (製作中)
+### `room-updated`
 
 | パラメータ | 説明 |
 | --- | --- |
@@ -90,13 +90,13 @@
 | `roomId` | 部屋ID (UUID) |
 | `memberNames`: string[] | 参加者の名前の配列 **←追加します** |
 
-### `answer-blocked` (製作中)
+### `answer-blocked`
 
 | パラメータ | 説明 |
 | --- | --- |
 | `answeringUserName` | 解答している人のユーザー名 |
 
-### `answer-unblocked` (製作中)
+### `answer-unblocked`
 
 ### `room-closed` (製作中)
 
