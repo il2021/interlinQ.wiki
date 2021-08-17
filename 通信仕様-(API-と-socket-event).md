@@ -97,7 +97,16 @@
 | --- | --- |
 | `answeringUserName` | 解答している人のユーザー名 |
 
-### `answer-unblocked`
+### ~`answer-unblocked`~ `problem-answered` と同等なので、削除しました。
+
+### `problem-answered`
+
+"solved" ではないことに注意してください。誤答もこのイベントで送られます。`submit-answer` を echo するイメージです。
+
+| パラメータ | 説明 |
+| --- | --- |
+| `userName` | ユーザー名 |
+| `isCorrect`: boolean | 正答か誤答か |
 
 ### `room-closed`
 
