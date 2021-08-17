@@ -6,6 +6,7 @@ cd client
 xcodegen
 open client.xcworkspace
 ```
+`client.xcodeproj`(青のプロジェクト)は外部ライブラリを無視するので、`client.xcworkspace`(白のプロジェクト)を開くようにしてください.
 
 ```
 /bin/bash: pod: command not found
