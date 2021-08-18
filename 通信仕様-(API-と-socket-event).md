@@ -77,6 +77,8 @@
 
 ### `answer-blocked`
 
+`start-answer` を送ってきたユーザーには送りません。
+
 | パラメータ | 説明 |
 | --- | --- |
 | `answeringUserName` | 解答している人のユーザー名 |
