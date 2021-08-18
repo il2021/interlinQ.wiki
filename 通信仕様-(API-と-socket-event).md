@@ -52,6 +52,14 @@
 | `roomId` | 部屋ID |
 | `isCorrect`: boolean | 正答か誤答か |
 
+### `close-room`
+
+部屋を削除します。部屋の参加者には `room-closed` を返します。
+
+| パラメータ | 説明 |
+| --- | --- |
+| `roomId` | 部屋ID |
+
 ## server から client
 
 ### `room-created`
