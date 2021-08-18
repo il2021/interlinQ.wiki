@@ -5,7 +5,7 @@
 
 # REST API
 
-### GET `/api/problems/next`
+### ✅ GET `/api/problems/next`
 
 指定された部屋における次の問題を返します。サーバー側がランダムに決定しますが、どのクライアントから叩いても、部屋の状況が同じなら同じ問題が返ってきます。与えられた roomId の部屋が閉じていれば、`{ available: false }` が返ります。
 
