@@ -20,6 +20,7 @@
 | パラメータ | 説明 |
 | --- | --- |
 | `available`: boolean | 部屋が存在するか |
+| `id` | 問題ID |
 | `question` | 問題 |
 | `answer` | 解答 |
 | `answerInKana` | 解答をひらがなに正規化したもの |
