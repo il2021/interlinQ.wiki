@@ -84,7 +84,7 @@
 
 ### `problem-answered`
 
-"solved" ではないことに注意してください。誤答もこのイベントで送られます。`submit-answer` を echo するイメージです。
+"solved" ではないことに注意してください。誤答もこのイベントで送られます。`submit-answer` を他の人に echo するイメージです。`submit-answer` を送ったクライアントには送りません。
 
 | パラメータ | 説明 |
 | --- | --- |
