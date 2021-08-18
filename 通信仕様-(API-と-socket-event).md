@@ -5,7 +5,7 @@
 
 # REST API
 
-### ✅ GET `/api/problems/next`
+### GET `/api/problems/next`
 
 指定された部屋における次の問題を返します。サーバー側がランダムに決定しますが、どのクライアントから叩いても、部屋の状況が同じなら同じ問題が返ってきます。与えられた roomId の部屋が閉じていれば、`{ available: false }` が返ります。
 
@@ -31,21 +31,21 @@
 
 ## client から server
 
-### ✅ `join-room`
+### `join-room`
 
 | パラメータ | 説明 |
 | --- | --- |
 | `userId` | ユーザーID (アプリを起動した時に作成する、アプリを消すまで変わらないUUID) |
 | `userName` | ユーザー名 **←追加します** |
 
-### ✅ `start-answer`
+### `start-answer`
 
 | パラメータ | 説明 |
 | --- | --- |
 | `userId` | ユーザーID |
 | `roomId` | 部屋ID (サーバーが与えるUUID) |
 
-### ✅ `submit-answer`
+### `submit-answer`
 
 | パラメータ | 説明 |
 | --- | --- |
@@ -55,7 +55,7 @@
 
 ## server から client
 
-### ✅ `room-created`
+### `room-created`
 
 | パラメータ | 説明 |
 | --- | --- |
@@ -68,14 +68,14 @@
 | `roomId` | 部屋ID |
 | `memberNames`: string[] | 参加者の名前の配列 |
 
-### ✅ `room-ready`
+### `room-ready`
 
 | パラメータ | 説明 |
 | --- | --- |
 | `roomId` | 部屋ID (UUID) |
 | `memberNames`: string[] | 参加者の名前の配列 **←追加します** |
 
-### ✅ `answer-blocked`
+### `answer-blocked`
 
 `start-answer` を送ってきたユーザーには送りません。
 
@@ -83,7 +83,7 @@
 | --- | --- |
 | `answeringUserName` | 解答している人のユーザー名 |
 
-### ✅ `problem-answered`
+### `problem-answered`
 
 "solved" ではないことに注意してください。誤答もこのイベントで送られます。`submit-answer` を echo するイメージです。
 
