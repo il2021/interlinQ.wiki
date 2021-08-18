@@ -1,6 +1,7 @@
 「こうした方がいい」「こういうのも足したい」などあれば、アバウトでも構いませんので気軽に教えて下さい :pray:
 
-以下において、型は、特に書いていなければ string です。
+* 型は、特に書いていなければ string です。
+* 動作確認を終えた endpoint/event には ✅ をつけています。
 
 # REST API
 
@@ -47,7 +48,7 @@
 
 ## client から server
 
-### `join-room`
+### ✅ `join-room`
 
 | パラメータ | 説明 |
 | --- | --- |
@@ -71,7 +72,7 @@
 
 ## server から client
 
-### `room-created`
+### ✅ `room-created`
 
 | パラメータ | 説明 |
 | --- | --- |
@@ -84,7 +85,7 @@
 | `roomId` | 部屋ID |
 | `memberNames`: string[] | 参加者の名前の配列 |
 
-### `room-ready`
+### ✅ `room-ready`
 
 | パラメータ | 説明 |
 | --- | --- |
