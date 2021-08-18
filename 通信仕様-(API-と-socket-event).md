@@ -5,25 +5,7 @@
 
 # REST API
 
-### ~GET `/api/problems/random`~ (非推奨にします)
-
-#### リクエスト
-
-| パラメータ | 説明 |
-| --- | --- |
-| `n` (optional): number | 問題数。デフォルトは5 |
-
-#### レスポンス
-
-次のようなオブジェクトの配列。
-
-| パラメータ | 説明 |
-| --- | --- |
-| `question` | 問題 |
-| `answer` | 解答 |
-| `answerInKana` | 解答をひらがなに正規化したもの |
-
-### GET `/api/problems/next` (製作中)
+### GET `/api/problems/next`
 
 指定された部屋における次の問題を返します。サーバー側がランダムに決定しますが、どのクライアントから叩いても、部屋の状況が同じなら同じ問題が返ってきます。与えられた roomId の部屋が閉じていれば、`{ available: false }` が返ります。
 
@@ -97,8 +79,6 @@
 | パラメータ | 説明 |
 | --- | --- |
 | `answeringUserName` | 解答している人のユーザー名 |
-
-### ~`answer-unblocked`~ `problem-answered` と同等なので、削除しました。
 
 ### `problem-answered`
 
