@@ -39,6 +39,7 @@ npm install
 以下のコマンドを実行する
 
 ```
+cd server
 npm run develop
 ```
 
